@@ -281,3 +281,9 @@ python live_radar_simulator.py
 ```
 
 Tüm teorik türetmeler, matematiksel formüller, algoritma sözde-kodları (pseudocode) ve detaylı analizler için [PROJE_RAPORU.md](PROJE_RAPORU.md) dosyasını inceleyebilirsiniz.
+
+---
+
+## Lisans
+
+Bu proje [MIT Lisansı](LICENSE) altında açık kaynaklıdır (`Copyright (c) 2026 Eda Nur Yasdıman`).
